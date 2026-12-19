@@ -1,6 +1,6 @@
-OneShot – PS5 Save Data Transfer
+OneShot – GTA VI Save Data Transfer
 
-Transfers PS5 save data from PPSA38500 to PPSA01547.
+Transfers VI save data from PPSA38500 to PPSA01547.
 
 Requirements
 
