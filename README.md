@@ -1,4 +1,4 @@
-OneShot – GTA VI Save Data Transfer
+ GTA VI Save Data Transfer
 
 Transfers VI save data from PPSA38500 to PPSA01547.
 
