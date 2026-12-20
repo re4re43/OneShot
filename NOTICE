@@ -1,0 +1,16 @@
+OneShot - PPSA38500 -> PPSA01547 GTA VI save transfer for PS5
+
+This program is a modified version of Garlic SaveMgr v2.0.6
+(commit 2f5246a7d8113062954ac2689f42fd901a95055f) and GarlicTransfer
+Copyright (C) earthonion and contributors
+https://github.com/earthonion/garlic-savemgr
+https://github.com/earthonion/GarlicTransfer
+
+Modifications (one-shot region transfer in main(), metadata and verify
+fallbacks) Copyright (C) 2026 re4re43.
+
+Licensed under the GNU General Public License v3.0 or later. See LICENSE.
+This program comes with ABSOLUTELY NO WARRANTY.
+
+Bundled third-party code keeps its own license: SQLite (public domain),
+miniz (MIT).
